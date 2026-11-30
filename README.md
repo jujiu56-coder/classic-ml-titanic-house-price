@@ -76,6 +76,17 @@ python src/train.py --data data/train.csv
 | 5 | Figures: confusion matrix / residual plot, feature importance |
 | 6 | Clean README, results table, conclusion: why this model |
 
+## Week 1 EDA / 第1周探索分析
+
+Done on Titanic train.csv (891 rows, 12 columns, overall survival rate 0.384).
+See [`results/eda_summary.md`](results/eda_summary.md) for full tables.
+Run `python src/eda.py --data data/train.csv --out results` to regenerate
+the summary and figures (`survival_by_sex_pclass.png`,
+`age_fare_distribution.png`, `missing_values.png`).
+
+Key findings: female survival 0.742 vs male 0.189; Pclass 1 / 2 / 3 =
+0.630 / 0.473 / 0.242; Cabin 77.1% missing, Age 19.9% missing.
+
 ## Results / 结果
 
 Fill after training / 训练后填写：
